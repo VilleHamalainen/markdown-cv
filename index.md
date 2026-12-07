@@ -7,7 +7,7 @@ title: Alex Codewright CV
 Student Developer | C#, Python, and Software Quality
 
 ## Currently
-Completing vocational software development studies with a focus on object-oriented programming in C#, programming fundamentals in Python, software testing, and collaborative development workflows. Also interesting in AI but not in AI psychosis.
+Completing vocational software development studies with a focus on object-oriented programming in C#, programming fundamentals in Python, software testing, and collaborative development workflows. Also interested in AI but not in AI psychosis.
 
 ## Interests
 Object-oriented software design, desktop application development, testing practices, and building reliable software in team environments.
@@ -88,7 +88,7 @@ Practicing both unit testing and functional testing in development assignments.
 Focus: verifying program correctness, identifying bugs early, and improving code reliability.
 
 ### Team-Based Software Development (Git & GitHub)
-Working in group projects using Git and GitHub for version control and collaboration.
+Working on group projects using Git and GitHub for version control and collaboration.
 
 Focus: branch-based workflow, commit discipline, merge handling, and collaborative development practices.
 
